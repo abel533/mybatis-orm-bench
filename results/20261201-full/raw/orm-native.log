@@ -1,0 +1,705 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.insertBatch100
+# Parameters: (db = H2)
+
+# Run progress: 0.00% complete, ETA 00:08:32
+# Fork: 1 of 2
+# Warmup Iteration   1: 2809.802 us/op
+# Warmup Iteration   2: 1138.194 us/op
+# Warmup Iteration   3: 1102.724 us/op
+Iteration   1: 1078.837 us/op
+Iteration   2: 1079.631 us/op
+Iteration   3: 1082.724 us/op
+Iteration   4: 1087.785 us/op
+Iteration   5: 1106.737 us/op
+
+# Run progress: 3.13% complete, ETA 00:10:21
+# Fork: 2 of 2
+# Warmup Iteration   1: 1793.481 us/op
+# Warmup Iteration   2: 1086.662 us/op
+# Warmup Iteration   3: 1099.800 us/op
+Iteration   1: 1141.464 us/op
+Iteration   2: 1109.022 us/op
+Iteration   3: 1079.563 us/op
+Iteration   4: 1086.142 us/op
+Iteration   5: 1095.816 us/op
+
+
+Result "bench.core.OrmBenchmark.insertBatch100":
+  1094.772 ±(99.9%) 29.859 us/op [Average]
+  (min, avg, max) = (1078.837, 1094.772, 1141.464), stdev = 19.750
+  CI (99.9%): [1064.913, 1124.631] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.insertBatch100
+# Parameters: (db = PG)
+
+# Run progress: 6.25% complete, ETA 00:10:07
+# Fork: 1 of 2
+# Warmup Iteration   1: 3413.541 us/op
+# Warmup Iteration   2: 1818.014 us/op
+# Warmup Iteration   3: 1778.103 us/op
+Iteration   1: 1535.869 us/op
+Iteration   2: 1657.781 us/op
+Iteration   3: 1681.673 us/op
+Iteration   4: 1546.415 us/op
+Iteration   5: 1635.799 us/op
+
+# Run progress: 9.38% complete, ETA 00:09:24
+# Fork: 2 of 2
+# Warmup Iteration   1: 3232.018 us/op
+# Warmup Iteration   2: 1912.537 us/op
+# Warmup Iteration   3: 1855.285 us/op
+Iteration   1: 1891.572 us/op
+Iteration   2: 1931.446 us/op
+Iteration   3: 1835.257 us/op
+Iteration   4: 1794.484 us/op
+Iteration   5: 1736.443 us/op
+
+
+Result "bench.core.OrmBenchmark.insertBatch100":
+  1724.674 ±(99.9%) 207.477 us/op [Average]
+  (min, avg, max) = (1535.869, 1724.674, 1931.446), stdev = 137.233
+  CI (99.9%): [1517.197, 1932.151] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.insertOne
+# Parameters: (db = H2)
+
+# Run progress: 12.50% complete, ETA 00:08:52
+# Fork: 1 of 2
+# Warmup Iteration   1: 19.857 us/op
+# Warmup Iteration   2: 12.737 us/op
+# Warmup Iteration   3: 12.582 us/op
+Iteration   1: 12.510 us/op
+Iteration   2: 12.429 us/op
+Iteration   3: 13.039 us/op
+Iteration   4: 13.286 us/op
+Iteration   5: 13.608 us/op
+
+# Run progress: 15.63% complete, ETA 00:08:38
+# Fork: 2 of 2
+# Warmup Iteration   1: 21.216 us/op
+# Warmup Iteration   2: 13.266 us/op
+# Warmup Iteration   3: 12.385 us/op
+Iteration   1: 12.576 us/op
+Iteration   2: 12.884 us/op
+Iteration   3: 12.980 us/op
+Iteration   4: 13.116 us/op
+Iteration   5: 12.770 us/op
+
+
+Result "bench.core.OrmBenchmark.insertOne":
+  12.920 ±(99.9%) 0.556 us/op [Average]
+  (min, avg, max) = (12.429, 12.920, 13.608), stdev = 0.367
+  CI (99.9%): [12.364, 13.475] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.insertOne
+# Parameters: (db = PG)
+
+# Run progress: 18.75% complete, ETA 00:08:22
+# Fork: 1 of 2
+# Warmup Iteration   1: 95.023 us/op
+# Warmup Iteration   2: 82.459 us/op
+# Warmup Iteration   3: 87.231 us/op
+Iteration   1: 73.803 us/op
+Iteration   2: 71.137 us/op
+Iteration   3: 64.840 us/op
+Iteration   4: 64.042 us/op
+Iteration   5: 68.363 us/op
+
+# Run progress: 21.88% complete, ETA 00:07:56
+# Fork: 2 of 2
+# Warmup Iteration   1: 95.028 us/op
+# Warmup Iteration   2: 80.654 us/op
+# Warmup Iteration   3: 90.826 us/op
+Iteration   1: 75.762 us/op
+Iteration   2: 71.391 us/op
+Iteration   3: 75.833 us/op
+Iteration   4: 73.729 us/op
+Iteration   5: 70.611 us/op
+
+
+Result "bench.core.OrmBenchmark.insertOne":
+  70.951 ±(99.9%) 6.273 us/op [Average]
+  (min, avg, max) = (64.042, 70.951, 75.833), stdev = 4.149
+  CI (99.9%): [64.678, 77.224] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.joinByDept
+# Parameters: (db = H2)
+
+# Run progress: 25.00% complete, ETA 00:07:32
+# Fork: 1 of 2
+# Warmup Iteration   1: 154.456 us/op
+# Warmup Iteration   2: 96.216 us/op
+# Warmup Iteration   3: 95.695 us/op
+Iteration   1: 102.426 us/op
+Iteration   2: 96.120 us/op
+Iteration   3: 100.806 us/op
+Iteration   4: 94.555 us/op
+Iteration   5: 98.931 us/op
+
+# Run progress: 28.13% complete, ETA 00:07:08
+# Fork: 2 of 2
+# Warmup Iteration   1: 168.294 us/op
+# Warmup Iteration   2: 93.741 us/op
+# Warmup Iteration   3: 92.540 us/op
+Iteration   1: 101.863 us/op
+Iteration   2: 101.391 us/op
+Iteration   3: 98.470 us/op
+Iteration   4: 95.590 us/op
+Iteration   5: 91.114 us/op
+
+
+Result "bench.core.OrmBenchmark.joinByDept":
+  98.127 ±(99.9%) 5.599 us/op [Average]
+  (min, avg, max) = (91.114, 98.127, 102.426), stdev = 3.703
+  CI (99.9%): [92.528, 103.726] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.joinByDept
+# Parameters: (db = PG)
+
+# Run progress: 31.25% complete, ETA 00:06:45
+# Fork: 1 of 2
+# Warmup Iteration   1: 279.934 us/op
+# Warmup Iteration   2: 192.347 us/op
+# Warmup Iteration   3: 170.817 us/op
+Iteration   1: 167.330 us/op
+Iteration   2: 175.515 us/op
+Iteration   3: 165.980 us/op
+Iteration   4: 168.197 us/op
+Iteration   5: 170.444 us/op
+
+# Run progress: 34.38% complete, ETA 00:06:24
+# Fork: 2 of 2
+# Warmup Iteration   1: 309.557 us/op
+# Warmup Iteration   2: 198.235 us/op
+# Warmup Iteration   3: 170.986 us/op
+Iteration   1: 178.253 us/op
+Iteration   2: 171.937 us/op
+Iteration   3: 172.810 us/op
+Iteration   4: 175.018 us/op
+Iteration   5: 169.968 us/op
+
+
+Result "bench.core.OrmBenchmark.joinByDept":
+  171.545 ±(99.9%) 5.925 us/op [Average]
+  (min, avg, max) = (165.980, 171.545, 178.253), stdev = 3.919
+  CI (99.9%): [165.620, 177.470] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.listAll10k
+# Parameters: (db = H2)
+
+# Run progress: 37.50% complete, ETA 00:06:04
+# Fork: 1 of 2
+# Warmup Iteration   1: 5854.888 us/op
+# Warmup Iteration   2: 4028.741 us/op
+# Warmup Iteration   3: 4138.379 us/op
+Iteration   1: 4175.247 us/op
+Iteration   2: 4134.552 us/op
+Iteration   3: 4243.942 us/op
+Iteration   4: 4457.992 us/op
+Iteration   5: 4257.360 us/op
+
+# Run progress: 40.63% complete, ETA 00:05:44
+# Fork: 2 of 2
+# Warmup Iteration   1: 6637.839 us/op
+# Warmup Iteration   2: 4101.086 us/op
+# Warmup Iteration   3: 3973.458 us/op
+Iteration   1: 3966.044 us/op
+Iteration   2: 4002.041 us/op
+Iteration   3: 4274.244 us/op
+Iteration   4: 4115.844 us/op
+Iteration   5: 4143.254 us/op
+
+
+Result "bench.core.OrmBenchmark.listAll10k":
+  4177.052 ±(99.9%) 214.490 us/op [Average]
+  (min, avg, max) = (3966.044, 4177.052, 4457.992), stdev = 141.872
+  CI (99.9%): [3962.562, 4391.542] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.listAll10k
+# Parameters: (db = PG)
+
+# Run progress: 43.75% complete, ETA 00:05:24
+# Fork: 1 of 2
+# Warmup Iteration   1: 11465.906 us/op
+# Warmup Iteration   2: 7421.742 us/op
+# Warmup Iteration   3: 7274.673 us/op
+Iteration   1: 7049.937 us/op
+Iteration   2: 7300.748 us/op
+Iteration   3: 7147.637 us/op
+Iteration   4: 7175.326 us/op
+Iteration   5: 7148.742 us/op
+
+# Run progress: 46.88% complete, ETA 00:05:05
+# Fork: 2 of 2
+# Warmup Iteration   1: 10165.648 us/op
+# Warmup Iteration   2: 7910.387 us/op
+# Warmup Iteration   3: 7333.291 us/op
+Iteration   1: 8208.496 us/op
+Iteration   2: 7638.892 us/op
+Iteration   3: 7283.225 us/op
+Iteration   4: 7446.289 us/op
+Iteration   5: 7963.917 us/op
+
+
+Result "bench.core.OrmBenchmark.listAll10k":
+  7436.321 ±(99.9%) 583.588 us/op [Average]
+  (min, avg, max) = (7049.937, 7436.321, 8208.496), stdev = 386.007
+  CI (99.9%): [6852.733, 8019.909] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.listByCondition
+# Parameters: (db = H2)
+
+# Run progress: 50.00% complete, ETA 00:04:46
+# Fork: 1 of 2
+# Warmup Iteration   1: 96.773 us/op
+# Warmup Iteration   2: 59.740 us/op
+# Warmup Iteration   3: 10583.341 us/op
+Iteration   1: 54.127 us/op
+Iteration   2: 52.307 us/op
+Iteration   3: 52.529 us/op
+Iteration   4: 208.771 us/op
+Iteration   5: 364.631 us/op
+
+# Run progress: 53.13% complete, ETA 00:06:48
+# Fork: 2 of 2
+# Warmup Iteration   1: 154.124 us/op
+# Warmup Iteration   2: 158.043 us/op
+# Warmup Iteration   3: 64.570 us/op
+Iteration   1: 58.509 us/op
+Iteration   2: 55.594 us/op
+Iteration   3: 55.795 us/op
+Iteration   4: 56.465 us/op
+Iteration   5: 56.825 us/op
+
+
+Result "bench.core.OrmBenchmark.listByCondition":
+  101.555 ±(99.9%) 157.662 us/op [Average]
+  (min, avg, max) = (52.307, 101.555, 364.631), stdev = 104.283
+  CI (99.9%): [≈ 0, 259.217] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.listByCondition
+# Parameters: (db = PG)
+
+# Run progress: 56.25% complete, ETA 00:06:13
+# Fork: 1 of 2
+# Warmup Iteration   1: 322.719 us/op
+# Warmup Iteration   2: 191.740 us/op
+# Warmup Iteration   3: 125.902 us/op
+Iteration   1: 120.318 us/op
+Iteration   2: 128.319 us/op
+Iteration   3: 116.365 us/op
+Iteration   4: 107.399 us/op
+Iteration   5: 115.314 us/op
+
+# Run progress: 59.38% complete, ETA 00:05:41
+# Fork: 2 of 2
+# Warmup Iteration   1: 189.528 us/op
+# Warmup Iteration   2: 148.893 us/op
+# Warmup Iteration   3: 124.961 us/op
+Iteration   1: 109.709 us/op
+Iteration   2: 122.819 us/op
+Iteration   3: 110.402 us/op
+Iteration   4: 122.887 us/op
+Iteration   5: 131.204 us/op
+
+
+Result "bench.core.OrmBenchmark.listByCondition":
+  118.474 ±(99.9%) 12.135 us/op [Average]
+  (min, avg, max) = (107.399, 118.474, 131.204), stdev = 8.026
+  CI (99.9%): [106.339, 130.608] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.page
+# Parameters: (db = H2)
+
+# Run progress: 62.50% complete, ETA 00:05:09
+# Fork: 1 of 2
+# Warmup Iteration   1: 1922.357 us/op
+# Warmup Iteration   2: 1719.014 us/op
+# Warmup Iteration   3: 1405.731 us/op
+Iteration   1: 1386.460 us/op
+Iteration   2: 1385.592 us/op
+Iteration   3: 1346.145 us/op
+Iteration   4: 1366.843 us/op
+Iteration   5: 1343.354 us/op
+
+# Run progress: 65.63% complete, ETA 00:04:39
+# Fork: 2 of 2
+# Warmup Iteration   1: 1691.170 us/op
+# Warmup Iteration   2: 1606.404 us/op
+# Warmup Iteration   3: 1362.452 us/op
+Iteration   1: 1313.461 us/op
+Iteration   2: 1295.522 us/op
+Iteration   3: 1279.392 us/op
+Iteration   4: 1275.916 us/op
+Iteration   5: 1303.893 us/op
+
+
+Result "bench.core.OrmBenchmark.page":
+  1329.658 ±(99.9%) 63.152 us/op [Average]
+  (min, avg, max) = (1275.916, 1329.658, 1386.460), stdev = 41.771
+  CI (99.9%): [1266.506, 1392.810] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.page
+# Parameters: (db = PG)
+
+# Run progress: 68.75% complete, ETA 00:04:09
+# Fork: 1 of 2
+# Warmup Iteration   1: 496.245 us/op
+# Warmup Iteration   2: 444.593 us/op
+# Warmup Iteration   3: 454.685 us/op
+Iteration   1: 445.689 us/op
+Iteration   2: 453.386 us/op
+Iteration   3: 423.270 us/op
+Iteration   4: 435.115 us/op
+Iteration   5: 430.121 us/op
+
+# Run progress: 71.88% complete, ETA 00:03:41
+# Fork: 2 of 2
+# Warmup Iteration   1: 480.409 us/op
+# Warmup Iteration   2: 469.655 us/op
+# Warmup Iteration   3: 458.287 us/op
+Iteration   1: 446.640 us/op
+Iteration   2: 457.439 us/op
+Iteration   3: 464.864 us/op
+Iteration   4: 473.099 us/op
+Iteration   5: 453.441 us/op
+
+
+Result "bench.core.OrmBenchmark.page":
+  448.306 ±(99.9%) 23.452 us/op [Average]
+  (min, avg, max) = (423.270, 448.306, 473.099), stdev = 15.512
+  CI (99.9%): [424.855, 471.758] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.selectById
+# Parameters: (db = H2)
+
+# Run progress: 75.00% complete, ETA 00:03:14
+# Fork: 1 of 2
+# Warmup Iteration   1: 9.751 us/op
+# Warmup Iteration   2: 7.239 us/op
+# Warmup Iteration   3: 5.583 us/op
+Iteration   1: 6.281 us/op
+Iteration   2: 5.652 us/op
+Iteration   3: 5.741 us/op
+Iteration   4: 5.614 us/op
+Iteration   5: 5.701 us/op
+
+# Run progress: 78.13% complete, ETA 00:02:48
+# Fork: 2 of 2
+# Warmup Iteration   1: 10.008 us/op
+# Warmup Iteration   2: 5.658 us/op
+# Warmup Iteration   3: 5.552 us/op
+Iteration   1: 5.426 us/op
+Iteration   2: 5.455 us/op
+Iteration   3: 5.522 us/op
+Iteration   4: 5.820 us/op
+Iteration   5: 5.764 us/op
+
+
+Result "bench.core.OrmBenchmark.selectById":
+  5.698 ±(99.9%) 0.368 us/op [Average]
+  (min, avg, max) = (5.426, 5.698, 6.281), stdev = 0.244
+  CI (99.9%): [5.329, 6.066] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.selectById
+# Parameters: (db = PG)
+
+# Run progress: 81.25% complete, ETA 00:02:22
+# Fork: 1 of 2
+# Warmup Iteration   1: 41.646 us/op
+# Warmup Iteration   2: 36.972 us/op
+# Warmup Iteration   3: 32.404 us/op
+Iteration   1: 31.370 us/op
+Iteration   2: 32.743 us/op
+Iteration   3: 32.183 us/op
+Iteration   4: 32.390 us/op
+Iteration   5: 31.600 us/op
+
+# Run progress: 84.38% complete, ETA 00:01:57
+# Fork: 2 of 2
+# Warmup Iteration   1: 42.191 us/op
+# Warmup Iteration   2: 37.472 us/op
+# Warmup Iteration   3: 33.236 us/op
+Iteration   1: 33.557 us/op
+Iteration   2: 33.076 us/op
+Iteration   3: 31.569 us/op
+Iteration   4: 31.370 us/op
+Iteration   5: 31.013 us/op
+
+
+Result "bench.core.OrmBenchmark.selectById":
+  32.087 ±(99.9%) 1.271 us/op [Average]
+  (min, avg, max) = (31.013, 32.087, 33.557), stdev = 0.841
+  CI (99.9%): [30.816, 33.358] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.updateById
+# Parameters: (db = H2)
+
+# Run progress: 87.50% complete, ETA 00:01:33
+# Fork: 1 of 2
+# Warmup Iteration   1: 17.487 us/op
+# Warmup Iteration   2: 9.835 us/op
+# Warmup Iteration   3: 10.193 us/op
+Iteration   1: 9.859 us/op
+Iteration   2: 10.035 us/op
+Iteration   3: 9.911 us/op
+Iteration   4: 9.862 us/op
+Iteration   5: 10.392 us/op
+
+# Run progress: 90.63% complete, ETA 00:01:09
+# Fork: 2 of 2
+# Warmup Iteration   1: 17.151 us/op
+# Warmup Iteration   2: 10.037 us/op
+# Warmup Iteration   3: 10.235 us/op
+Iteration   1: 9.932 us/op
+Iteration   2: 9.887 us/op
+Iteration   3: 9.699 us/op
+Iteration   4: 10.432 us/op
+Iteration   5: 9.743 us/op
+
+
+Result "bench.core.OrmBenchmark.updateById":
+  9.975 ±(99.9%) 0.376 us/op [Average]
+  (min, avg, max) = (9.699, 9.975, 10.432), stdev = 0.249
+  CI (99.9%): [9.599, 10.351] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.updateById
+# Parameters: (db = PG)
+
+# Run progress: 93.75% complete, ETA 00:00:45
+# Fork: 1 of 2
+# Warmup Iteration   1: 82.997 us/op
+# Warmup Iteration   2: 71.375 us/op
+# Warmup Iteration   3: 70.809 us/op
+Iteration   1: 66.260 us/op
+Iteration   2: 65.562 us/op
+Iteration   3: 67.569 us/op
+Iteration   4: 68.122 us/op
+Iteration   5: 66.432 us/op
+
+# Run progress: 96.88% complete, ETA 00:00:22
+# Fork: 2 of 2
+# Warmup Iteration   1: 82.977 us/op
+# Warmup Iteration   2: 78.496 us/op
+# Warmup Iteration   3: 75.877 us/op
+Iteration   1: 67.685 us/op
+Iteration   2: 68.995 us/op
+Iteration   3: 63.833 us/op
+Iteration   4: 71.418 us/op
+Iteration   5: 64.847 us/op
+
+
+Result "bench.core.OrmBenchmark.updateById":
+  67.072 ±(99.9%) 3.308 us/op [Average]
+  (min, avg, max) = (63.833, 67.072, 71.418), stdev = 2.188
+  CI (99.9%): [63.764, 70.381] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:12:01
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                     (db)  Mode  Cnt     Score     Error  Units
+OrmBenchmark.insertBatch100     H2  avgt   10  1094.772 ±  29.859  us/op
+OrmBenchmark.insertBatch100     PG  avgt   10  1724.674 ± 207.477  us/op
+OrmBenchmark.insertOne          H2  avgt   10    12.920 ±   0.556  us/op
+OrmBenchmark.insertOne          PG  avgt   10    70.951 ±   6.273  us/op
+OrmBenchmark.joinByDept         H2  avgt   10    98.127 ±   5.599  us/op
+OrmBenchmark.joinByDept         PG  avgt   10   171.545 ±   5.925  us/op
+OrmBenchmark.listAll10k         H2  avgt   10  4177.052 ± 214.490  us/op
+OrmBenchmark.listAll10k         PG  avgt   10  7436.321 ± 583.588  us/op
+OrmBenchmark.listByCondition    H2  avgt   10   101.555 ± 157.662  us/op
+OrmBenchmark.listByCondition    PG  avgt   10   118.474 ±  12.135  us/op
+OrmBenchmark.page               H2  avgt   10  1329.658 ±  63.152  us/op
+OrmBenchmark.page               PG  avgt   10   448.306 ±  23.452  us/op
+OrmBenchmark.selectById         H2  avgt   10     5.698 ±   0.368  us/op
+OrmBenchmark.selectById         PG  avgt   10    32.087 ±   1.271  us/op
+OrmBenchmark.updateById         H2  avgt   10     9.975 ±   0.376  us/op
+OrmBenchmark.updateById         PG  avgt   10    67.072 ±   3.308  us/op
+
+Benchmark result is saved to results/20261201-full/raw/orm-native.json

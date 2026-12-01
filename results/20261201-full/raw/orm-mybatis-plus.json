@@ -1,0 +1,1124 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.insertBatch100",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 28950.730119063723,
+            "scoreError" : 131439.95033663223,
+            "scoreConfidence" : [
+                -102489.22021756851,
+                160390.68045569595
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1166.3177090379008,
+                "50.0" : 1382.573637429194,
+                "90.0" : 248977.59430813696,
+                "95.0" : 276382.54880456027,
+                "99.0" : 276382.54880456027,
+                "99.9" : 276382.54880456027,
+                "99.99" : 276382.54880456027,
+                "99.999" : 276382.54880456027,
+                "99.9999" : 276382.54880456027,
+                "100.0" : 276382.54880456027
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    1256.6016959798994,
+                    1166.3177090379008,
+                    276382.54880456027,
+                    1218.4226997563946,
+                    1168.8775251168224
+                ],
+                [
+                    2333.00384032634,
+                    1685.396606571188,
+                    1453.1560348583878,
+                    1530.9850344299923,
+                    1311.99124
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.insertBatch100",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 2515.6519644477457,
+            "scoreError" : 213.88096221924437,
+            "scoreConfidence" : [
+                2301.7710022285014,
+                2729.53292666699
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2276.0644584755405,
+                "50.0" : 2550.2093506304436,
+                "90.0" : 2705.7112058410007,
+                "95.0" : 2715.6507557666214,
+                "99.0" : 2715.6507557666214,
+                "99.9" : 2715.6507557666214,
+                "99.99" : 2715.6507557666214,
+                "99.999" : 2715.6507557666214,
+                "99.9999" : 2715.6507557666214,
+                "100.0" : 2715.6507557666214
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    2548.6362114649683,
+                    2715.6507557666214,
+                    2616.2552565104165,
+                    2605.5049348958332,
+                    2615.193816993464
+                ],
+                [
+                    2551.7824897959185,
+                    2337.1194865810967,
+                    2373.0106453143535,
+                    2276.0644584755405,
+                    2517.3015886792455
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.insertOne",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 15.92510405323134,
+            "scoreError" : 1.0745773714167388,
+            "scoreConfidence" : [
+                14.850526681814602,
+                16.99968142464808
+            ],
+            "scorePercentiles" : {
+                "0.0" : 15.01253694433395,
+                "50.0" : 15.728463294957706,
+                "90.0" : 17.150630873395446,
+                "95.0" : 17.172632540050483,
+                "99.0" : 17.172632540050483,
+                "99.9" : 17.172632540050483,
+                "99.99" : 17.172632540050483,
+                "99.999" : 17.172632540050483,
+                "99.9999" : 17.172632540050483,
+                "100.0" : 17.172632540050483
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    16.9526158735001,
+                    15.396744862301997,
+                    15.5490267530754,
+                    15.769506819400208,
+                    15.01253694433395
+                ],
+                [
+                    16.485223382424447,
+                    15.398723320401503,
+                    17.172632540050483,
+                    15.687419770515204,
+                    15.82661026631011
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.insertOne",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 90.95476997067527,
+            "scoreError" : 10.055424968834583,
+            "scoreConfidence" : [
+                80.89934500184069,
+                101.01019493950986
+            ],
+            "scorePercentiles" : {
+                "0.0" : 84.9482335428523,
+                "50.0" : 89.2360244656856,
+                "90.0" : 106.91023824542754,
+                "95.0" : 108.38106008560437,
+                "99.0" : 108.38106008560437,
+                "99.9" : 108.38106008560437,
+                "99.99" : 108.38106008560437,
+                "99.999" : 108.38106008560437,
+                "99.9999" : 108.38106008560437,
+                "100.0" : 108.38106008560437
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    88.10583394265075,
+                    108.38106008560437,
+                    92.3357832810192,
+                    89.22625568637945,
+                    87.33580596428415
+                ],
+                [
+                    89.90884770592729,
+                    93.67284168383593,
+                    89.24579324499175,
+                    86.38724456920751,
+                    84.9482335428523
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.joinByDept",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 103.57256759683187,
+            "scoreError" : 10.16968649944277,
+            "scoreConfidence" : [
+                93.4028810973891,
+                113.74225409627465
+            ],
+            "scorePercentiles" : {
+                "0.0" : 97.87847810558246,
+                "50.0" : 100.93745946669713,
+                "90.0" : 117.37086304860283,
+                "95.0" : 117.87843989393046,
+                "99.0" : 117.87843989393046,
+                "99.9" : 117.87843989393046,
+                "99.99" : 117.87843989393046,
+                "99.999" : 117.87843989393046,
+                "99.9999" : 117.87843989393046,
+                "100.0" : 117.87843989393046
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    112.80267144065408,
+                    101.37432867061983,
+                    101.5202735207551,
+                    97.87847810558246,
+                    97.96317959643451
+                ],
+                [
+                    100.47577195097448,
+                    100.50059026277445,
+                    106.11347952689084,
+                    117.87843989393046,
+                    99.21846299970241
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.joinByDept",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 183.75537381646,
+            "scoreError" : 9.299613658397737,
+            "scoreConfidence" : [
+                174.45576015806228,
+                193.05498747485774
+            ],
+            "scorePercentiles" : {
+                "0.0" : 177.29810254364975,
+                "50.0" : 183.34538994041907,
+                "90.0" : 194.39432940270035,
+                "95.0" : 194.4850105979582,
+                "99.0" : 194.4850105979582,
+                "99.9" : 194.4850105979582,
+                "99.99" : 194.4850105979582,
+                "99.999" : 194.4850105979582,
+                "99.9999" : 194.4850105979582,
+                "100.0" : 194.4850105979582
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    179.49095728643215,
+                    194.4850105979582,
+                    193.57819864537979,
+                    186.09792613953488,
+                    177.29810254364975
+                ],
+                [
+                    178.33418464693295,
+                    183.62386018544018,
+                    177.95471823843417,
+                    183.06805170678138,
+                    183.62272817405673
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.listAll10k",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 4442.42150545187,
+            "scoreError" : 211.58356846978057,
+            "scoreConfidence" : [
+                4230.83793698209,
+                4654.00507392165
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4239.333504237288,
+                "50.0" : 4478.204403248167,
+                "90.0" : 4627.944557033638,
+                "95.0" : 4631.328796296296,
+                "99.0" : 4631.328796296296,
+                "99.9" : 4631.328796296296,
+                "99.99" : 4631.328796296296,
+                "99.999" : 4631.328796296296,
+                "99.9999" : 4631.328796296296,
+                "100.0" : 4631.328796296296
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    4500.021029213483,
+                    4275.11241025641,
+                    4239.333504237288,
+                    4456.387777282851,
+                    4288.332299785868
+                ],
+                [
+                    4542.919979591837,
+                    4376.245639737991,
+                    4631.328796296296,
+                    4597.4864036697245,
+                    4517.047214446952
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.listAll10k",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 8052.677366229624,
+            "scoreError" : 729.708030569911,
+            "scoreConfidence" : [
+                7322.969335659713,
+                8782.385396799535
+            ],
+            "scorePercentiles" : {
+                "0.0" : 7320.030423357664,
+                "50.0" : 7994.000527698412,
+                "90.0" : 9048.602789760262,
+                "95.0" : 9112.693168181819,
+                "99.0" : 9112.693168181819,
+                "99.9" : 9112.693168181819,
+                "99.99" : 9112.693168181819,
+                "99.999" : 9112.693168181819,
+                "99.9999" : 9112.693168181819,
+                "100.0" : 9112.693168181819
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    8041.623116465864,
+                    7669.5956513409965,
+                    7320.030423357664,
+                    7961.785075396825,
+                    7827.39565234375
+                ],
+                [
+                    7883.623145669291,
+                    8026.21598,
+                    8212.02206557377,
+                    8471.789383966245,
+                    9112.693168181819
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.listByCondition",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 71.95871821397012,
+            "scoreError" : 10.381486270482759,
+            "scoreConfidence" : [
+                61.577231943487355,
+                82.34020448445287
+            ],
+            "scorePercentiles" : {
+                "0.0" : 67.1237239354384,
+                "50.0" : 69.03276886711375,
+                "90.0" : 85.98230241508618,
+                "95.0" : 86.31854509363943,
+                "99.0" : 86.31854509363943,
+                "99.9" : 86.31854509363943,
+                "99.99" : 86.31854509363943,
+                "99.999" : 86.31854509363943,
+                "99.9999" : 86.31854509363943,
+                "100.0" : 86.31854509363943
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    67.1237239354384,
+                    67.54029012324835,
+                    68.83730495233506,
+                    67.47355091921067,
+                    69.22823278189243
+                ],
+                [
+                    69.82018175788886,
+                    82.956118308107,
+                    86.31854509363943,
+                    68.43471512145057,
+                    71.8545191464904
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.listByCondition",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 139.57319443263447,
+            "scoreError" : 14.173306140331203,
+            "scoreConfidence" : [
+                125.39988829230326,
+                153.74650057296566
+            ],
+            "scorePercentiles" : {
+                "0.0" : 128.4094286447968,
+                "50.0" : 136.7482512093481,
+                "90.0" : 151.68483447219313,
+                "95.0" : 151.77581887851886,
+                "99.0" : 151.77581887851886,
+                "99.9" : 151.77581887851886,
+                "99.99" : 151.77581887851886,
+                "99.999" : 151.77581887851886,
+                "99.9999" : 151.77581887851886,
+                "100.0" : 151.77581887851886
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    150.74723988243275,
+                    150.86597481526164,
+                    151.77581887851886,
+                    146.0505742241694,
+                    135.35623210177292
+                ],
+                [
+                    132.93031235462217,
+                    138.14027031692328,
+                    128.4094286447968,
+                    131.8818080042197,
+                    129.57428510362695
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.page",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 2200.656358925832,
+            "scoreError" : 257.05358440942376,
+            "scoreConfidence" : [
+                1943.6027745164083,
+                2457.709943335256
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1987.0435501489574,
+                "50.0" : 2193.5485920700185,
+                "90.0" : 2554.34941349976,
+                "95.0" : 2579.5590451030926,
+                "99.0" : 2579.5590451030926,
+                "99.9" : 2579.5590451030926,
+                "99.99" : 2579.5590451030926,
+                "99.999" : 2579.5590451030926,
+                "99.9999" : 2579.5590451030926,
+                "100.0" : 2579.5590451030926
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    2579.5590451030926,
+                    2221.416832408435,
+                    2165.6803517316016,
+                    2238.0692446927374,
+                    2108.5219557428873
+                ],
+                [
+                    2327.4627290697676,
+                    2257.8576128668174,
+                    2080.266284823285,
+                    2040.6859826707441,
+                    1987.0435501489574
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.page",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 954.8088837005873,
+            "scoreError" : 182.47434360551466,
+            "scoreConfidence" : [
+                772.3345400950727,
+                1137.283227306102
+            ],
+            "scorePercentiles" : {
+                "0.0" : 810.7363217179902,
+                "50.0" : 937.0584748198362,
+                "90.0" : 1129.0255445829127,
+                "95.0" : 1131.9592273755657,
+                "99.0" : 1131.9592273755657,
+                "99.9" : 1131.9592273755657,
+                "99.99" : 1131.9592273755657,
+                "99.999" : 1131.9592273755657,
+                "99.9999" : 1131.9592273755657,
+                "100.0" : 1131.9592273755657
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    813.8935788839823,
+                    1131.9592273755657,
+                    928.908557103064,
+                    911.3334851936219,
+                    810.7363217179902
+                ],
+                [
+                    1048.966770844258,
+                    1102.6223994490358,
+                    1037.2788735095905,
+                    945.2083925366084,
+                    817.1812303921569
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.selectById",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 7.848949825195672,
+            "scoreError" : 0.559140737273921,
+            "scoreConfidence" : [
+                7.289809087921751,
+                8.408090562469592
+            ],
+            "scorePercentiles" : {
+                "0.0" : 7.294429658210675,
+                "50.0" : 7.91044160902321,
+                "90.0" : 8.500550601501306,
+                "95.0" : 8.53562675166846,
+                "99.0" : 8.53562675166846,
+                "99.9" : 8.53562675166846,
+                "99.99" : 8.53562675166846,
+                "99.999" : 8.53562675166846,
+                "99.9999" : 8.53562675166846,
+                "100.0" : 8.53562675166846
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    8.184865249996932,
+                    7.966521549337847,
+                    7.981695092026988,
+                    7.988027498572358,
+                    8.53562675166846
+                ],
+                [
+                    7.537811345850241,
+                    7.854361668708573,
+                    7.71330352991074,
+                    7.294429658210675,
+                    7.432855907673901
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.selectById",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 36.67978724391696,
+            "scoreError" : 1.7411500488239846,
+            "scoreConfidence" : [
+                34.93863719509298,
+                38.420937292740945
+            ],
+            "scorePercentiles" : {
+                "0.0" : 35.08380394289122,
+                "50.0" : 37.016393104352936,
+                "90.0" : 38.10102177852441,
+                "95.0" : 38.130804506118714,
+                "99.0" : 38.130804506118714,
+                "99.9" : 38.130804506118714,
+                "99.99" : 38.130804506118714,
+                "99.999" : 38.130804506118714,
+                "99.9999" : 38.130804506118714,
+                "100.0" : 38.130804506118714
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    38.130804506118714,
+                    37.83297723017569,
+                    35.14703819932527,
+                    35.47679875485553,
+                    36.74450314130355
+                ],
+                [
+                    35.08380394289122,
+                    36.08292459501389,
+                    37.288283067402325,
+                    37.32632529018773,
+                    37.6844137118957
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.updateById",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "H2"
+        },
+        "primaryMetric" : {
+            "score" : 14.857653766758933,
+            "scoreError" : 1.3676206200686405,
+            "scoreConfidence" : [
+                13.490033146690292,
+                16.22527438682757
+            ],
+            "scorePercentiles" : {
+                "0.0" : 14.026095880900957,
+                "50.0" : 14.521582092918665,
+                "90.0" : 16.165845156539614,
+                "95.0" : 16.167855227210268,
+                "99.0" : 16.167855227210268,
+                "99.9" : 16.167855227210268,
+                "99.99" : 16.167855227210268,
+                "99.999" : 16.167855227210268,
+                "99.9999" : 16.167855227210268,
+                "100.0" : 16.167855227210268
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    14.026095880900957,
+                    14.116809760745289,
+                    14.115845856412065,
+                    14.621724768630203,
+                    16.167855227210268
+                ],
+                [
+                    14.242972323685429,
+                    14.47504939173982,
+                    14.56811479409751,
+                    16.09431514366406,
+                    16.147754520503714
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "bench.core.OrmBenchmark.updateById",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench",
+            "-Xms2g",
+            "-Xmx2g",
+            "-XX:+UseG1GC",
+            "-Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench",
+            "-Dpg.user=bench",
+            "-Dpg.password=bench"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-1-deb13u1-Debian",
+        "warmupIterations" : 3,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "db" : "PG"
+        },
+        "primaryMetric" : {
+            "score" : 82.4387546985527,
+            "scoreError" : 11.612838038351708,
+            "scoreConfidence" : [
+                70.82591666020099,
+                94.05159273690441
+            ],
+            "scorePercentiles" : {
+                "0.0" : 73.61088459132228,
+                "50.0" : 81.83067474265064,
+                "90.0" : 93.7363689094127,
+                "95.0" : 93.92375615138994,
+                "99.0" : 93.92375615138994,
+                "99.9" : 93.92375615138994,
+                "99.99" : 93.92375615138994,
+                "99.999" : 93.92375615138994,
+                "99.9999" : 93.92375615138994,
+                "100.0" : 93.92375615138994
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    93.92375615138994,
+                    84.13260889131898,
+                    74.92808622691688,
+                    75.7752485225034,
+                    73.61088459132228
+                ],
+                [
+                    92.04988373161764,
+                    91.00582401383139,
+                    81.91581704270915,
+                    75.29990537132532,
+                    81.74553244259214
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

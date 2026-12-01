@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>bench</groupId><artifactId>mybatis-orm-bench</artifactId><version>1.0.0</version></parent>
+  <artifactId>fw-tk-mapper</artifactId>
+
+  <dependencies>
+    <dependency><groupId>bench</groupId><artifactId>bench-core</artifactId></dependency>
+    <dependency><groupId>tk.mybatis</groupId><artifactId>mapper-core</artifactId><version>${tk-mapper.version}</version>
+      <!-- mapper-core/mapper-base 6.0.0 把 logback-classic 声明成了 compile 依赖，这里排除，日志统一走 slf4j-nop -->
+      <exclusions><exclusion><groupId>ch.qos.logback</groupId><artifactId>logback-classic</artifactId></exclusion></exclusions></dependency><dependency><groupId>tk.mybatis</groupId><artifactId>mapper-base</artifactId><version>${tk-mapper.version}</version>
+      <exclusions><exclusion><groupId>ch.qos.logback</groupId><artifactId>logback-classic</artifactId></exclusion></exclusions></dependency><dependency><groupId>com.github.pagehelper</groupId><artifactId>pagehelper</artifactId><version>${pagehelper.version}</version></dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-shade-plugin</artifactId></plugin>
+    </plugins>
+  </build>
+</project>

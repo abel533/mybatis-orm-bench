@@ -1,0 +1,16 @@
+日期: 2026-12-01 15:02 CST
+CPU: Intel(R) Xeon(R) Processor
+逻辑核数: 8
+Thread(s) per core: 1
+Core(s) per socket: 8
+Socket(s): 1
+L3 cache: 320 MiB (1 instance)
+内存: 15Gi 总量, 5.4Gi 可用(开始时)
+系统: Debian GNU/Linux 13 (trixie) / 内核 6.12.113+
+虚拟化: container-other
+JDK: openjdk version "21.0.13.1" 2026-11-17 OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian) 
+Maven: Apache Maven 3.9.9
+PostgreSQL: PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+PostgreSQL shared_buffers: 128MB（与 JMH 同机，走 127.0.0.1 TCP）
+H2: 2.5.252 内存库 jdbc:h2:mem:bench（与 JMH 同一个 JVM）
+连接池: HikariCP 7.1.0，maximumPoolSize=4，autoCommit=true

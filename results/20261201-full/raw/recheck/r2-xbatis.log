@@ -1,0 +1,81 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.insertOne
+# Parameters: (db = PG)
+
+# Run progress: 0.00% complete, ETA 00:00:32
+# Fork: 1 of 1
+# Warmup Iteration   1: 95.399 us/op
+# Warmup Iteration   2: 79.924 us/op
+# Warmup Iteration   3: 77.458 us/op
+Iteration   1: 79.618 us/op
+Iteration   2: 72.701 us/op
+Iteration   3: 66.937 us/op
+Iteration   4: 62.347 us/op
+Iteration   5: 62.259 us/op
+
+
+Result "bench.core.OrmBenchmark.insertOne":
+  68.772 ±(99.9%) 28.566 us/op [Average]
+  (min, avg, max) = (62.259, 68.772, 79.618), stdev = 7.419
+  CI (99.9%): [40.206, 97.338] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-1-deb13u1-Debian
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g -XX:+UseG1GC -Dpg.url=jdbc:postgresql://127.0.0.1:5432/bench -Dpg.user=bench -Dpg.password=bench
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.core.OrmBenchmark.updateById
+# Parameters: (db = PG)
+
+# Run progress: 50.00% complete, ETA 00:00:17
+# Fork: 1 of 1
+# Warmup Iteration   1: 95.750 us/op
+# Warmup Iteration   2: 69.305 us/op
+# Warmup Iteration   3: 75.201 us/op
+Iteration   1: 76.447 us/op
+Iteration   2: 80.029 us/op
+Iteration   3: 73.536 us/op
+Iteration   4: 67.776 us/op
+Iteration   5: 66.009 us/op
+
+
+Result "bench.core.OrmBenchmark.updateById":
+  72.759 ±(99.9%) 22.573 us/op [Average]
+  (min, avg, max) = (66.009, 72.759, 80.029), stdev = 5.862
+  CI (99.9%): [50.187, 95.332] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:35
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                (db)  Mode  Cnt   Score    Error  Units
+OrmBenchmark.insertOne     PG  avgt    5  68.772 ± 28.566  us/op
+OrmBenchmark.updateById    PG  avgt    5  72.759 ± 22.573  us/op
+
+Benchmark result is saved to results/20261201-full/raw/recheck/r2-xbatis.json
